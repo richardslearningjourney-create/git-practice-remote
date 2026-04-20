@@ -8,6 +8,15 @@ footer {
     color: gray;
 }
 
+
+h3 {
+    color: rgb(13, 58, 16);
+}
+
 h2 {
-    color: magenta;
+    color: rgb(13, 58, 16);
+}
+
+li{
+    color: navy;
 }
